@@ -1,0 +1,21 @@
+# Prizm Elite Pools - Luxury Landing Page
+
+A high-end, modern landing page designed for a luxury pool maintenance company in the Dubai market.
+
+## ✨ Features
+- **Cinematic Hero:** Pill-shaped hero section scaled for 100vh visibility.
+- **Before/After Gallery:** Visual proof of service quality.
+- **Service Pricing:** Clean, high-contrast pricing tiers.
+- **WhatsApp Integration:** Instant conversion tool for mobile users.
+- **Responsive Design:** Fully optimized for Mobile, Tablet, and Desktop.
+
+## 🛠️ Tech Stack
+- **HTML5 / CSS3**
+- **Tailwind CSS** (via CDN)
+- **Google Fonts** (Montserrat)
+- **FontAwesome** (Icons)
+
+## 🚀 How to use
+1. Clone the repository.
+2. Open `index.html` in any browser.
+3. Replace placeholder images in `assets/` with your own professional photography.
